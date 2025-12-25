@@ -1,0 +1,9 @@
+[project]
+name = "my-cli-app"
+version = "0.1.0"
+description = "A Python CLI application."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+my-cli = "my_cli_app.cli:main"
